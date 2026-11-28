@@ -1,0 +1,6 @@
+Training_Images/
+Ground_Truth/
+*.pth
+trained_unet_model*
+.ipynb_checkpoints/
+__pycache__/
